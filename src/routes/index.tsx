@@ -153,7 +153,7 @@ function Index() {
       <section id="sobre" className="mx-auto grid max-w-6xl gap-10 px-5 py-20 md:grid-cols-2">
         <h2 className="font-display text-4xl md:text-5xl">Oi, eu sou a Adriane <span className="text-primary">✦</span></h2>
         <div className="space-y-4 text-muted-foreground">
-          <p>Tenho 29 anos, sou do Paraná e uso 12 anos de experiência em comunicação e vendas para criar conteúdos autênticos, humanizados e com potencial real de conversão.</p>
+          <p>Tenho 30 anos, sou do Paraná e uso 12 anos de experiência em comunicação e vendas para criar conteúdos autênticos, humanizados e com potencial real de conversão.</p>
           <p>Uno naturalidade e estratégia: cada vídeo nasce de um gancho pensado para prender a atenção e terminar em ação.</p>
           <div className="flex flex-wrap gap-2 pt-2">
             {site.equipment.map((e) => <span key={e} className="rounded-full bg-muted px-3 py-1 text-xs font-medium text-foreground">{e}</span>)}

@@ -12,7 +12,7 @@ export const site = {
     { value: "20+", label: "vídeos publicados" },
     { value: "1,2 mil", label: "views em um único short" },
   ],
-  equipment: ["iPhone 13", "Microfone de lapela sem fio", "Iluminação LED", "Tripé"],
+  equipment: ["iPhone 14 Pro Max", "Microfone de lapela sem fio", "Iluminação LED", "Tripé"],
   niches: ["Maternidade", "Beleza", "Saúde", "Lifestyle", "Tecnologia", "Casa", "Moda", "Turismo"],
   brands: ["Eudora Siàge", "Potere Semijoias", "Ano Zero", "LD Sports", "Refúgio da Neia", "Energia Solar", "Proteção Veicular"],
 };
