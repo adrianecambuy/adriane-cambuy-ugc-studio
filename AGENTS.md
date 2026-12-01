@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Site copy, links and YouTube video IDs live in src/content/site.ts so the owner can edit them without touching layout. Why: user wants to adjust content herself.
+- No prices on the site; quotes go through WhatsApp. Why: owner requested.
