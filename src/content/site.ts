@@ -1,11 +1,11 @@
+import profile from "@/assets/adriane_profile.jpeg.asset.json";
 // ✏️ EDITE AQUI: todos os textos, links e vídeos do site ficam neste arquivo.
 
 export const site = {
   name: "Adriane Cambuy",
   whatsapp: "https://wa.me/message/FEQ2BBKIXH4PC1",
   youtube: "https://youtube.com/@adrianecambuyugc",
-  photo:
-    "https://yt3.googleusercontent.com/TVKjxq257t4-c1yTpu-OfviQa4JQrddZoYxQi3w8XlWKtW3YudfLiuXAyaw-rKCuikocn6ok1w=s900-c-k-c0x00ffffff-no-rj",
+  photo: profile.url, // troque a foto em src/assets
   location: "Paraná · atendo todo o Brasil",
   stats: [
     { value: "12 anos", label: "em comunicação e vendas" },
