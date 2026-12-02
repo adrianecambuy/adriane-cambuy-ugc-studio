@@ -31,7 +31,7 @@ jobs:
           bun-version: latest
 
       - name: Instalar dependências
-        run: bun install --frozen-lockfile
+        run: bun install
 
       - name: Gerar versão de produção
         run: bun install
