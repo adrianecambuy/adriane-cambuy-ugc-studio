@@ -5,7 +5,7 @@ export const site = {
   name: "Adriane Cambuy",
   whatsapp: "https://wa.me/message/FEQ2BBKIXH4PC1",
   youtube: "https://youtube.com/@adrianecambuyugc",
- photo: "/images/adriane_profile.jpeg",
+photo: "/images/adriane_profile.jpeg",
   location: "Paraná · atendo todo o Brasil",
   stats: [
     { value: "12 anos", label: "em comunicação e vendas" },
