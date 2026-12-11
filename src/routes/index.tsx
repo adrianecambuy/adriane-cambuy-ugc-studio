@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { ArrowUpRight, MessageCircle, Sparkles, Star } from "lucide-react";
 import { ShortCard } from "@/components/ShortCard";
-import { formats, site, steps, testimonials, videos } from "@/content/site";
+import { formats, instagramVideos, site, steps, testimonials, videos } from "@/content/site";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -39,7 +39,7 @@ function Index() {
         <div className="mx-auto flex max-w-6xl items-center justify-between px-5 py-3">
           <a href="#topo" className="font-display text-2xl">Adriane Cambuy<span className="text-primary">.</span></a>
           <nav className="hidden gap-6 text-sm md:flex">
-            <a href="#videos">Vídeos</a><a href="#formatos">Formatos</a><a href="#processo">Como funciona</a><a href="#sobre">Sobre</a>
+            <a href="#videos">Vídeos</a><a href="#formatos">Formatos</a><a href="#processo">Como funciona</a><a href="#sobre">Sobre</a><a href="/terapias">Terapias</a>
           </nav>
           <a href={site.whatsapp} target="_blank" rel="noreferrer" className="rounded-full bg-ink px-4 py-2 text-xs font-semibold text-ink-foreground">Orçamento</a>
         </div>
@@ -69,7 +69,21 @@ function Index() {
         </div>
         <div className="relative mx-auto w-full max-w-sm">
           <div className="absolute -inset-3 rotate-3 rounded-[2rem] bg-secondary" />
-          <img src={site.photo} alt="Adriane Cambuy" fetchPriority="high" className="relative aspect-[4/5] w-full rounded-[2rem] object-cover" />
+          <div className="relative aspect-[9/16] w-full overflow-hidden rounded-[2rem] bg-ink shadow-xl">
+            <video
+              src="/videos/ugc/manifesto-ugc.mp4"
+              autoPlay
+              muted
+              loop
+              playsInline
+              controls
+              className="h-full w-full object-cover"
+              aria-label="Manifesto UGC — Adriane Cambuy"
+            />
+            <p className="pointer-events-none absolute inset-x-0 bottom-0 bg-gradient-to-t from-ink/85 via-ink/40 to-transparent px-5 pb-5 pt-16 text-sm font-semibold text-white">
+              Sou a Adriane — vídeos que parecem indicação de amiga e vendem como anúncio
+            </p>
+          </div>
           <div className="absolute -bottom-5 -left-5 flex items-center gap-2 rounded-2xl bg-card px-4 py-3 shadow-xl">
             <Star className="size-4 fill-primary text-primary" /><span className="text-sm font-semibold">Marcas que voltam a contratar</span>
           </div>
@@ -96,6 +110,23 @@ function Index() {
         </div>
         <div className="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
           {videos.map((v) => <ShortCard key={v.id} {...v} />)}
+        </div>
+      </section>
+
+      {/* DO INSTAGRAM */}
+      <section className="mx-auto max-w-6xl px-5 py-20">
+        <p className="text-xs font-semibold uppercase tracking-widest text-primary">Do Instagram</p>
+        <h2 className="mt-2 font-display text-4xl md:text-5xl">Os vídeos que estão no ar no Instagram.</h2>
+        <div className="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
+          {instagramVideos.map((v) => (
+            <figure key={v.src} className="group">
+              <div className="relative aspect-[9/16] overflow-hidden rounded-2xl bg-ink">
+                <video src={v.src} controls preload="metadata" playsInline className="h-full w-full object-cover" aria-label={v.title} />
+                <span className="absolute left-3 top-3 rounded-full bg-background/90 px-2.5 py-1 text-[11px] font-semibold text-foreground">{v.tag}</span>
+              </div>
+              <figcaption className="mt-2 text-sm font-medium leading-snug">{v.title}</figcaption>
+            </figure>
+          ))}
         </div>
       </section>
 
@@ -171,7 +202,7 @@ function Index() {
       </section>
 
       <footer className="border-t py-8 text-center text-xs text-muted-foreground">
-        © {new Date().getFullYear()} {site.name} · {site.location}
+        © {new Date().getFullYear()} {site.name} · {site.location} · <a href="/terapias" className="font-semibold underline underline-offset-4">Terapias integrativas</a>
       </footer>
     </main>
   );
