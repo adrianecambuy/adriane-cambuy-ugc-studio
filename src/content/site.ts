@@ -59,3 +59,16 @@ export const testimonials = [
   { brand: "Potere", quote: "Destacaram a minha naturalidade ao falar e ao apresentar as peças — exatamente o que busco entregar." },
   { brand: "LD Sports", quote: "Elogiaram minha comunicação e a qualidade do vídeo, do roteiro à edição final." },
 ];
+
+// Vídeos do Instagram, hospedados no próprio site (public/videos/ugc/).
+// Para adicionar: coloque o .mp4 em public/videos/ugc/ e acrescente uma linha aqui.
+export const instagramVideos = [
+  { src: "/videos/ugc/manifesto-ugc.mp4", title: "Manifesto UGC", tag: "Apresentação · 13/07/2026" },
+  { src: "/videos/ugc/eudora-siage.mp4", title: "Eudora Siàge — Ultra Bond Reset", tag: "Beleza · 02/09/2026" },
+  { src: "/videos/ugc/usezbaby-1212.mp4", title: "@usezbaby — canguru, promo 12.12", tag: "Maternidade · 10/12/2026" },
+  { src: "/videos/ugc/usezbaby-cupom.mp4", title: "@usezbaby — canguru, cupom ADRIANE10", tag: "Maternidade · 01/11/2026" },
+  { src: "/videos/ugc/potere.mp4", title: "Potere Semijoias — unboxing", tag: "Moda · 21/07/2026" },
+  { src: "/videos/ugc/ano-zero.mp4", title: "Ano Zero — macacões para bebê", tag: "Maternidade · 16/08/2026" },
+  { src: "/videos/ugc/dalle.mp4", title: "Dalle Supermercados — Dia dos Pais", tag: "Campanha · 08/08/2026" },
+  { src: "/videos/ugc/bastidores.mp4", title: "Bastidores da criação UGC", tag: "Bastidores · 15/07/2026" },
+];
