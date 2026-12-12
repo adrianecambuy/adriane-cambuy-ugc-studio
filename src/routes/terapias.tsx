@@ -212,6 +212,30 @@ function Terapias() {
         </div>
       </section>
 
+      {/* VÍDEOS */}
+      <section id="videos" className="mx-auto max-w-6xl px-5 py-16 text-center">
+        <h2 className="font-display text-4xl md:text-5xl">Veja como é um atendimento</h2>
+        <p className="mt-3 opacity-90">Vídeos mostrando cada terapia na prática — aperte o play.</p>
+        <div className="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-3">
+          {therapyVideos.map((v) => (
+            <figure key={v.src} className="text-left">
+              <div className="aspect-[9/16] overflow-hidden rounded-2xl bg-black">
+                <video
+                  src={v.src}
+                  controls
+                  preload="metadata"
+                  playsInline
+                  className="h-full w-full object-cover"
+                />
+              </div>
+              <figcaption className="mt-2 text-sm leading-snug opacity-90">
+                {v.caption}
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+      </section>
+
       {/* SERVIÇOS */}
       <section className="mx-auto max-w-6xl px-5 py-16">
         <div className="space-y-16">
@@ -304,30 +328,6 @@ function Terapias() {
               Quero saber datas e valor
             </a>
           </div>
-        </div>
-      </section>
-
-      {/* VÍDEOS */}
-      <section id="videos" className="mx-auto max-w-6xl px-5 py-16 text-center">
-        <h2 className="font-display text-4xl md:text-5xl">Veja como é um atendimento</h2>
-        <p className="mt-3 opacity-90">Vídeos mostrando cada terapia na prática — aperte o play.</p>
-        <div className="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-3">
-          {therapyVideos.map((v) => (
-            <figure key={v.src} className="text-left">
-              <div className="aspect-[9/16] overflow-hidden rounded-2xl bg-black">
-                <video
-                  src={v.src}
-                  controls
-                  preload="metadata"
-                  playsInline
-                  className="h-full w-full object-cover"
-                />
-              </div>
-              <figcaption className="mt-2 text-sm leading-snug opacity-90">
-                {v.caption}
-              </figcaption>
-            </figure>
-          ))}
         </div>
       </section>
 
