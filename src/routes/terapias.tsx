@@ -100,8 +100,8 @@ const services = [
 const packages = [
   {
     name: "1 sessão",
-    price: "R$ 147",
-    per: "R$ 147 por sessão",
+    price: "R$ 177",
+    per: "R$ 177 por sessão",
     save: "",
     zap: `${ZAP}?text=Ol%C3%A1%21%20Quero%20agendar%20a%20Massagem%20Integrativa%20%281%20sess%C3%A3o%29.`,
   },
@@ -109,14 +109,14 @@ const packages = [
     name: "5 sessões",
     price: "R$ 675",
     per: "R$ 135 por sessão",
-    save: "Economia de R$ 60",
+    save: "Economia de R$ 210",
     zap: `${ZAP}?text=Ol%C3%A1%21%20Quero%20agendar%20a%20Massagem%20Integrativa%20%285%20sess%C3%B5es%29.`,
   },
   {
     name: "10 sessões",
     price: "R$ 1.250",
     per: "R$ 125 por sessão",
-    save: "Economia de R$ 220",
+    save: "Economia de R$ 520",
     zap: `${ZAP}?text=Ol%C3%A1%21%20Quero%20agendar%20a%20Massagem%20Integrativa%20%2810%20sess%C3%B5es%29.`,
   },
 ];
