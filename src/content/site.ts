@@ -68,7 +68,4 @@ export const instagramVideos = [
   { src: "/videos/ugc/ano-zero.mp4", title: "Ano Zero — macacões para bebê", tag: "Maternidade · 16/08/2026" },
   { src: "/videos/ugc/dalle.mp4", title: "Dalle Supermercados — Dia dos Pais", tag: "Campanha · 08/08/2026" },
   { src: "/videos/ugc/bastidores.mp4", title: "Bastidores da criação UGC", tag: "Bastidores · 15/07/2026" },
-  { src: "/videos/ugc/dbianco-cachos.mp4", title: "D'Bianco — kit cachos", tag: "Beleza · 16/09/2026" },
-  { src: "/videos/ugc/sanchz-banheiro.mp4", title: "Sanchz — kit de banheiro", tag: "Casa · 30/09/2026" },
-  { src: "/videos/ugc/lectra.mp4", title: "Lectra — app de estudos", tag: "Tecnologia · 22/10/2026" },
 ];
